@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tela {
+    width: 390px;
+    height: 690px;
+    position: relative;
+    overflow: hidden;
+    background-image: url("CONVITE.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.conteudo {
+
+    position: absolute;
+    width: 100%;
+    top: 70px;
+    text-align: center;
+
+}
+
+h1 {
+
+    color: #00479d;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2 {
+
+    color: #6b9827;
+    margin-top: 45px;
+    font-size: 30px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.linha {
+
+    width: 75px;
+    height: 5px;
+
+    background: #6b9827;
+
+    margin: 22px auto;
+
+    border-radius: 20px;
+
+}
+
+h3 {
+
+    color: #d46d00;
+    font-size: 30px;
+    line-height: 40px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* DINOS */
+/* Grupo dos dinos */
+
+.dinos {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 6px;
+}
+
+.dino1,
+.dino2,
+.dino4 {
+    width: 82px;
+}
+
+.dino3 {
+    width: 98px;
+}
+
+/* voando */
+
+.dino5 {
+
+    position: absolute;
+
+    width: 85px;
+
+    top: 90px;
+    right: 25px;
+
+    z-index: 5;
+
+}
